@@ -1,0 +1,171 @@
+{
+  "_说明": "把尖括号内容换成自己的信息。没有的字段可以删掉。身份证号等敏感信息只存在本地这个文件里，不要发到聊天或公开仓库。",
+  "basics": {
+    "birthDate": "<YYYY-MM-DD>",
+    "currentCity": "<现居城市>",
+    "email": "<联系邮箱，写在简历上的那个>",
+    "ethnicity": "<民族>",
+    "gender": "<男/女>",
+    "graduationDate": "<YYYY-MM>",
+    "heightCm": null,
+    "highestDegree": "<硕士/本科>",
+    "homeAddress": "<家庭地址>",
+    "hukou": "<户口所在地，省+市+区县>",
+    "idNumber": "<身份证号>",
+    "idType": "居民身份证",
+    "label": "<求职方向，如 后端开发工程师>",
+    "loginEmail": "<登录邮箱，Muse 能读取验证码的那个，可与联系邮箱不同>",
+    "mailingAddress": "<邮寄地址>",
+    "maritalStatus": "<未婚/已婚>",
+    "name": "<姓名>",
+    "nativePlace": "<籍贯>",
+    "phone": "<手机号，也是很多平台的登录账号>",
+    "politicalStatus": "<政治面貌，如 群众/共青团员/中共党员>",
+    "summary": "<个人简介，2到4句，写学历背景、核心技能和实习亮点>",
+    "wechat": "<微信号，没有单独微信号时可与手机号相同>",
+    "weightKg": null,
+    "nationality": "<国籍>"
+  },
+  "education": [
+    {
+      "degree": "<硕士/学士>",
+      "endDate": "<YYYY-MM>",
+      "fullTime": true,
+      "gaokaoTotal": "<高考总分，高中阶段填>",
+      "gpa": "<GPA，没有可删>",
+      "major": "<专业>",
+      "ranking": "<年级排名口径>",
+      "researchDirection": "<研究方向，研究生填>",
+      "school": "<学校全称>",
+      "stage": "<硕士/本科/高中>",
+      "startDate": "<YYYY-MM>",
+      "academicPublications": "<论文发表情况，没有就写 无>",
+      "courseScores": [
+        {
+          "course": "<课程名，如 高等数学>",
+          "score": "<分数>"
+        },
+        {
+          "course": "<课程名，如 大学物理>",
+          "score": "<分数>"
+        }
+      ],
+      "department": "<学院>",
+      "educationType": "<全日制统分统招/其他，表单常问>",
+      "highestScoringMajorCourse": {
+        "course": "<最高分专业课>",
+        "score": "<分数>"
+      },
+      "failedCourses": "<挂科情况，如 无/挂1科，表单常问>"
+    }
+  ],
+  "emergencyContact": {
+    "name": "<姓名>",
+    "phone": "<电话>",
+    "relation": "<关系>"
+  },
+  "expected": {
+    "annualSalary": "<期望年薪>",
+    "cities": [
+      "<期望城市1>",
+      "<期望城市2>"
+    ],
+    "notes": "<其他期望，如 落户、行业偏好>",
+    "roles": [
+      "<目标岗位1>",
+      "<目标岗位2>"
+    ],
+    "settlementExpectation": "<落户期望，如 有/无>"
+  },
+  "experience": [
+    {
+      "company": "<公司或项目名>",
+      "description": "<全文详细版：简介+技术栈+各技术点展开，不要写一句话概括版>",
+      "endDate": "<YYYY-MM>",
+      "role": "<岗位名称>",
+      "startDate": "<YYYY-MM>",
+      "type": "<实习/项目>"
+    }
+  ],
+  "family": [
+    {
+      "name": "<姓名>",
+      "phone": "<电话>",
+      "position": "<职务>",
+      "relation": "<父亲/母亲>",
+      "workplace": "<工作单位>",
+      "politicalStatus": "<政治面貌>",
+      "education": "<学历>",
+      "birthDate": "<YYYY-MM>"
+    }
+  ],
+  "files": {
+    "photo": "<证件照文件名>",
+    "resumePdf": "<简历附件文件名.pdf>",
+    "resumePdfDisplayName": "<投递时用的附件显示名.pdf>",
+    "studentStatusReport": "<学信网学籍验证报告文件名>",
+    "transcriptBachelor": "<本科成绩单文件名>",
+    "transcriptMaster": "<硕士成绩单文件名>"
+  },
+  "languages": [
+    {
+      "certificateFile": "<证书文件名>",
+      "level": "<语言等级或分数>",
+      "name": "英语"
+    }
+  ],
+  "preferences": {
+    "defaultTranscript": "<默认成绩单附件文件名>",
+    "rankingChoice": "<排名下拉的统一口径，事先和用户确认一个固定档位>",
+    "skipCompanies": [
+      "<明确不投的公司>"
+    ],
+    "skipRoleTypes": [
+      "<明确不投的岗位类型>"
+    ]
+  },
+  "skills": [
+    "<技能1>",
+    "<技能2>"
+  ],
+  "application": {
+    "acceptRelocation": "<是否接受调剂，如 是>",
+    "emergencyContactName": "<紧急联系人姓名>",
+    "emergencyContactPhone": "<紧急联系人电话>",
+    "interviewSitePreference": "<面试站点偏好城市>",
+    "recruitmentSource": "<招聘信息来源，如 校园招聘网站>",
+    "startDate": "<预计到岗时间 YYYY-MM-DD>",
+    "internshipDuration": "<可实习时长，如 X 个月，实习类表单常问>"
+  },
+  "awards": [
+    {
+      "title": "<奖项名称>",
+      "level": "<国家级/省级/校级>",
+      "date": "<YYYY-MM>"
+    }
+  ],
+  "campusPractice": [
+    {
+      "organization": "<组织>",
+      "position": "<职务>",
+      "summary": "<一句话>"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "<证书名称>",
+      "issuer": "<颁发机构>",
+      "date": "<YYYY-MM>"
+    }
+  ],
+  "interests": [
+    "<兴趣爱好1>",
+    "<兴趣爱好2>"
+  ],
+  "skillLevels": [
+    {
+      "skill": "<技能名>",
+      "level": "<熟练/熟悉/一般，表单常按档位问>"
+    }
+  ]
+}

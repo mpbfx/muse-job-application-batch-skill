@@ -1,0 +1,5 @@
+name: "job_application_batch"
+title: "批量投递简历"
+description: "Use when batch-applying to campus or social recruitment jobs from a job list, a spreadsheet or single postings, filling application forms or sending application emails from one reusable resume source, tracking every submission and parking human-only blockers instead of stalling."
+category: "Work and knowledge"
+include_in_prompt: true
